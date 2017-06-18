@@ -1,0 +1,1 @@
+You can view the changelog for each release [here](https://github.com/alexjlockwood/ShapeShifter/releases).
